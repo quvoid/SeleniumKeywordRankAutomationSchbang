@@ -1,0 +1,5 @@
+gspread
+google-auth
+undetected-chromedriver
+selenium
+python-dotenv

@@ -1,0 +1,12 @@
+# Environment
+.env
+__pycache__/
+*.pyc
+
+# Secrets
+service_account.json
+proxy_auth_plugin.zip
+
+# Chrome driver artifacts
+undetected_chromedriver*
+*.log
